@@ -1,6 +1,5 @@
 import { Navbar, Container, Row, Col, Button } from "react-bootstrap";
 import MobileMenu from "./MobileMenu";
-
 const NavbarAppleMusic = ({
   onSearch,
   onTyping,
@@ -30,12 +29,22 @@ const NavbarAppleMusic = ({
           <Col xs={4} md={12} className="d-flex justify-content-center">
             <div className="player-capsule">
               {/*mediapalyer*/}
-              <div className="player-controls d-none d-md-flex">
-                <i className="bi bi-shuffle"></i>
-                <i className="bi bi-skip-start-fill"></i>
-                <i className="bi bi-play-fill text-white fs-4"></i>
-                <i className="bi bi-skip-end-fill"></i>
-                <i className="bi bi-repeat"></i>
+              <div className="player-controls d-none d-md-flex align-items-center gap-3">
+                <i className="bi bi-shuffle" style={{ cursor: "pointer" }}></i>
+                <i
+                  className="bi bi-skip-start-fill"
+                  style={{ cursor: "pointer" }}
+                ></i>
+                <i
+                  className={`bi ${isPlaying ? "bi-pause-fill" : "bi-play-fill"} text-white fs-2`}
+                  style={{ cursor: "pointer" }}
+                  onClick={() => setIsPlaying(!isPlaying)}
+                ></i>
+                <i
+                  className="bi bi-skip-end-fill"
+                  style={{ cursor: "pointer" }}
+                ></i>
+                <i className="bi bi-repeat" style={{ cursor: "pointer" }}></i>
               </div>
 
               {/*logo*/}

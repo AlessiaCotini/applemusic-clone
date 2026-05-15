@@ -69,11 +69,13 @@ function App() {
           <MainforSong />
           <MainFetch query={searchQuery} onSongSelect={setCurrentSong} />
           <ExploreElse />
-          <MobilePlayer
-            song={currentSong}
-            isPlaying={isPlaying}
-            setIsPlaying={setIsPlaying}
-          />
+          <div className="d-block d-md-none">
+            <MobilePlayer
+              song={currentSong}
+              isPlaying={isPlaying}
+              setIsPlaying={setIsPlaying}
+            />
+          </div>
           <Footer />
         </Col>
       </Row>

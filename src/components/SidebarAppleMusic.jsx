@@ -22,7 +22,7 @@ const SidebarAppleMusic = ({
         <div className="position-relative">
           <Form.Control
             type="text"
-            placeholder="Cerca"
+            placeholder="Cerca un brano"
             className="search-input"
             onChange={(e) => onTyping(e.target.value)}
             onKeyDown={(e) => {

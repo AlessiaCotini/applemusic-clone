@@ -2,7 +2,7 @@ import { Container, Row, Col } from "react-bootstrap";
 
 const MainforSong = () => {
   return (
-    <Container fluid className="p-3 p-md-4 text-light bg-dark min-vh-100">
+    <Container fluid className="p-3 p-md-4 text-light bg-dark min-h-100">
       <Row>
         <Col xs={12} className="mb-2 px-md-4">
           <h1 className="fw-bold mb-0 fs-2 fs-md-1">Novità</h1>

@@ -158,7 +158,7 @@ cursor: pointer;
 }
 @media (max-width: 576px){
   body {
-  padding-bottom: 50px !important;
+  padding-bottom: 75px !important;
 }
 }
 /*mobile menu*/

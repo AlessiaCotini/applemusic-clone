@@ -1,46 +1,51 @@
-import { Navbar } from "react-bootstrap";
-import { Container, Row, Col } from "react-bootstrap";
-import Form from "react-bootstrap/Form";
-import InputGroup from "react-bootstrap/InputGroup";
-const NavbarAppleMusic = function () {
-  return (
-    <>
-      <Navbar className="bg-black text-secondary navbar">
-        <Container fluid>
-          <Row className="w-100 align-items-center">
-            <Col xs={3} className="d-flex justify-content-start">
-              <Navbar.Brand to="/" className="navbar-brand m-0">
-                <i className="bi bi-spotify text-white icon"></i>
-              </Navbar.Brand>
-            </Col>
+import { Navbar, Container, Row, Col, Button } from "react-bootstrap";
 
-            <Col
-              xs={6}
-              className="d-flex  justify-content-center align-items-center"
-            >
-              <InputGroup className="inputnavbar">
-                <InputGroup.Text>
-                  <i className="bi bi-search text-white"></i>
-                </InputGroup.Text>
-                <Form.Control aria-label="Search" />
-                <InputGroup.Text>
-                  <i className="bi bi-archive-fill text-white"></i>
-                </InputGroup.Text>
-              </InputGroup>
-            </Col>
-            <Col xs={3} className="align-items-center">
-              <div className="d-flex justify-content-end align-items-center">
-                <i className="bi bi-bell text-secondary lasticon mx-1 d-flex align-items-center"></i>
-                <i className="bi bi-people text-secondary lasticon mx-1  d-flex align-items-center"></i>
-                <div className="profile-container">
-                  <p className="profilenavbar">A</p>
-                </div>
+const NavbarAppleMusic = () => {
+  return (
+    <Navbar className="apple-navbar sticky-top">
+      <Container fluid className="px-3">
+        <Row className="w-100 align-items-center g-0">
+          {/*hamburger*/}
+          <Col xs={4} className="d-md-none">
+            <i className="bi bi-list text-danger fs-2"></i>
+          </Col>
+
+          {/*dekstop*/}
+          <Col xs={4} md={12} className="d-flex justify-content-center">
+            <div className="player-capsule">
+              {/*mediapalyer*/}
+              <div className="player-controls d-none d-md-flex">
+                <i className="bi bi-shuffle"></i>
+                <i className="bi bi-skip-start-fill"></i>
+                <i className="bi bi-play-fill text-white fs-4"></i>
+                <i className="bi bi-skip-end-fill"></i>
+                <i className="bi bi-repeat"></i>
               </div>
-            </Col>
-          </Row>
-        </Container>
-      </Navbar>
-    </>
+
+              {/*logo*/}
+              <div className="apple-logo-center p-1 w-50 text-center">
+                <img src="/apple (1).svg" alt="Logo" />
+              </div>
+
+              {/*vol e button*/}
+              <div className="player-tools d-none d-md-flex">
+                <div className="d-flex align-items-center me-3">
+                  <i className="bi bi-volume-down-fill text-secondary me-2"></i>
+                  <input type="range" className="apple-range" />
+                </div>
+                <Button className="btn-apple-red">Accedi</Button>
+              </div>
+            </div>
+          </Col>
+
+          {/*mobile*/}
+          <Col xs={4} className="d-md-none d-flex justify-content-end">
+            <span className="text-danger fw-bold">Accedi</span>
+          </Col>
+        </Row>
+      </Container>
+    </Navbar>
   );
 };
+
 export default NavbarAppleMusic;

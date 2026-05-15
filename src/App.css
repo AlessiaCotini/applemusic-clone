@@ -1,1 +1,129 @@
+/*COLORI INIZIATI */
+:root {
+  --apple-dark: #1a1a1a;
+  --apple-capsule: #2c2c2e;
+  --apple-red: #fa233b;
+}
 
+body {
+  background-color: #000;
+  color: white;
+}
+
+/*NAVBAR*/
+.apple-navbar {
+  background-color: var(--apple-dark) !important;
+  height: 54px;
+  border-bottom: 1px solid #333;
+}
+
+.player-capsule {
+  border-radius: 6px;
+  height: 34px;
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+}
+
+.player-controls {
+  padding-right: 15px;
+  gap: 15px;
+  color: #a1a1a1;
+  align-items: center;
+}
+
+.apple-logo-center img {
+  height: 16px;
+  filter: brightness(0) invert(1);
+}
+
+.player-tools {
+  align-items: center;
+}
+
+.btn-apple-red {
+  background-color: var(--apple-red) !important;
+  border: none !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  padding: 2px 10px !important;
+  border-radius: 4px !important;
+}
+
+.apple-range {
+  width: 60px;
+  accent-color: var(--apple-red);
+}
+
+/*SIDEBAR*/
+.sidebar-container {
+  background-color: var(--apple-dark);
+}
+
+.search-box { position: relative; }
+.search-box i {
+  position: absolute;
+  left: 10px;
+  top: 8px;
+  color: #888;
+}
+
+.search-input {
+  background-color: var(--apple-capsule) !important;
+  border: none !important;
+  color: white !important;
+  padding-left: 35px !important;
+  font-size: 14px !important;
+  height: 32px !important;
+}
+
+.nav-apple {
+  color: #d1d1d1 !important;
+  padding: 8px 12px !important;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-apple i {
+  color: var(--apple-red);
+  margin-right: 12px;
+  font-size: 1.1rem;
+}
+
+.nav-apple.active {
+  background-color: var(--apple-capsule) !important;
+  color: white !important;
+}
+p{
+    font-size: 1rem !important;
+  }
+/*MOBILE*/
+@media (max-width: 767px) {
+  .apple-navbar { background-color: #000 !important; }
+  .player-capsule { background-color: transparent; justify-content: center; }
+  .player-controls, .player-tools { display: none !important; }
+}
+/*titoli*/
+@media (max-width: 576px) {
+  h1 {
+    font-size: 1.8rem !important;
+  }
+  p {
+    font-size: 1rem !important;
+  }
+  .small-mobile {
+    font-size: 0.75rem !important;
+  }
+}
+/*footer*/
+.hover-light:hover {
+color: #f8f9fa !important;
+transition: color 0.2s ease-in-out;
+}
+.cursor-pointer {
+cursor: pointer;
+}

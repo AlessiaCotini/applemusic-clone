@@ -58,13 +58,13 @@ const MobilePlayer = ({ song, isPlaying, setIsPlaying }) => {
 
           <Col xs={4} className="d-flex justify-content-end align-items-center">
             <i
-              className={`bi ${isPlaying ? "bi-pause-fill" : "bi-play-fill"} text-light`}
+              className={`bi ${isPlaying ? "bi-pause-fill" : "bi-play-fill"} text-light d-block d-md-none`}
               onClick={() => setIsPlaying(!isPlaying)}
               style={{ fontSize: "2rem", cursor: "pointer" }}
             ></i>
             <i
-              className="bi bi-fast-forward-fill text-light opacity-75"
-              style={{ fontSize: "1.5rem" }}
+              className="bi bi-fast-forward-fill text-light opacity-75 ms-3"
+              style={{ fontSize: "1.5rem", cursor: "pointer" }}
             ></i>
           </Col>
         </Row>

@@ -11,7 +11,7 @@ import MobilePlayer from "./MobilePlayer";
 import { useState } from "react";
 
 function App() {
-  const [searchQuery, setSearchQuery] = useState("blink182");
+  const [searchQuery, setSearchQuery] = useState("the smiths");
   const [currentSong, setCurrentSong] = useState(null);
   const [suggestions, setSuggestions] = useState([]);
 
